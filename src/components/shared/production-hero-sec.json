@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_shared_production_hero_secs",
+  "info": {
+    "displayName": "production_hero_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "text": {
+      "type": "text"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

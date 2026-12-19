@@ -1,0 +1,33 @@
+{
+  "kind": "singleType",
+  "collectionName": "contacts_sec_components",
+  "info": {
+    "singularName": "contacts-sec-component",
+    "pluralName": "contacts-sec-components",
+    "displayName": "contacts_sec_component"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "text": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "consacts_list": {
+      "type": "component",
+      "component": "shared.contacts-sec-component-list",
+      "repeatable": false
+    }
+  }
+}

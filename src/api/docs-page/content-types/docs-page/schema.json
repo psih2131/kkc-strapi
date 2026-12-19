@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "docs_pages",
+  "info": {
+    "singularName": "docs-page",
+    "pluralName": "docs-pages",
+    "displayName": "Docs"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "page_title": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "page_title"
+    },
+    "page_title_for_nav_meny": {
+      "type": "string"
+    },
+    "text_page": {
+      "type": "richtext"
+    }
+  }
+}

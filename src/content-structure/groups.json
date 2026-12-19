@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "sections": {
+    "collectionTypes": {
+      "groups": [
+        {
+          "parent": null,
+          "name": "News",
+          "id": "grp_4d5cd47cf36447d8b53087cc",
+          "children": [
+            {
+              "uid": "api::new.new",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::news-category.news-category",
+              "type": "contentType"
+            }
+          ]
+        },
+        {
+          "parent": null,
+          "name": "Forms",
+          "id": "grp_06cf0b57265d459f8730e3f6",
+          "children": [
+            {
+              "uid": "api::form-request-modal.form-request-modal",
+              "type": "contentType"
+            }
+          ]
+        }
+      ]
+    },
+    "singleTypes": {
+      "groups": [
+        {
+          "parent": null,
+          "name": "components",
+          "id": "grp_3ca130ae58d842d9a20158f9",
+          "children": [
+            {
+              "uid": "api::contacts-widget.contacts-widget",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::cookie-component.cookie-component",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::footer-component.footer-component",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::header-component.header-component",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::contacts-sec-component.contacts-sec-component",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::partners-sec-component.partners-sec-component",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::certificate-sec-component.certificate-sec-component",
+              "type": "contentType"
+            }
+          ]
+        },
+        {
+          "parent": null,
+          "name": "pages",
+          "id": "grp_3d60839c7eea4ab69c0b9966",
+          "children": [
+            {
+              "uid": "api::contacts-page.contacts-page",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::home-page.home-page",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::about-page.about-page",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::production-page.production-page",
+              "type": "contentType"
+            }
+          ]
+        },
+        {
+          "parent": null,
+          "name": "single-pages",
+          "id": "grp_e19dcc6800d4465583ee4f15",
+          "children": []
+        }
+      ]
+    }
+  }
+}

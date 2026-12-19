@@ -1,0 +1,32 @@
+{
+  "kind": "singleType",
+  "collectionName": "header_components",
+  "info": {
+    "singularName": "header-component",
+    "pluralName": "header-components",
+    "displayName": "header_component"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "header_logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "phone": {
+      "type": "component",
+      "component": "items.footer-contact-item",
+      "repeatable": false
+    },
+    "email": {
+      "type": "component",
+      "component": "items.footer-contact-item",
+      "repeatable": false
+    }
+  }
+}

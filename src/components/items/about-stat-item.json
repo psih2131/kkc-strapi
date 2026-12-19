@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_items_about_stat_items",
+  "info": {
+    "displayName": "about_stat_item"
+  },
+  "options": {},
+  "attributes": {
+    "value_text": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "is_accent": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "config": {}
+}

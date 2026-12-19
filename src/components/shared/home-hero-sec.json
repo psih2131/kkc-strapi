@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_shared_home_hero_secs",
+  "info": {
+    "displayName": "home_hero_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "title_2": {
+      "type": "string"
+    },
+    "subtitle_2": {
+      "type": "string"
+    },
+    "background_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

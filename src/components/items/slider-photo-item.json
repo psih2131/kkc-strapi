@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_items_slider_photo_items",
+  "info": {
+    "displayName": "slider_photo_item"
+  },
+  "options": {},
+  "attributes": {
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "title": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

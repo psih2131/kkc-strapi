@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_items_stat_items",
+  "info": {
+    "displayName": "stat_item"
+  },
+  "options": {},
+  "attributes": {
+    "value_text": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

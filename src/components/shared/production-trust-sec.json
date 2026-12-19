@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_production_trust_secs",
+  "info": {
+    "displayName": "production_trust_sec"
+  },
+  "options": {},
+  "attributes": {
+    "stats": {
+      "type": "component",
+      "component": "items.about-stat-item",
+      "repeatable": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

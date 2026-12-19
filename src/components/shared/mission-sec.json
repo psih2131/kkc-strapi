@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_mission_secs",
+  "info": {
+    "displayName": "mission_sec"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "certificate_sec_components",
+  "info": {
+    "singularName": "certificate-sec-component",
+    "pluralName": "certificate-sec-components",
+    "displayName": "certificate_sec_component"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title_section": {
+      "type": "string"
+    },
+    "text_1": {
+      "type": "string"
+    },
+    "text_2": {
+      "type": "string"
+    },
+    "certeficat_items_slider": {
+      "type": "component",
+      "component": "items.certeficat-item",
+      "repeatable": true
+    }
+  }
+}

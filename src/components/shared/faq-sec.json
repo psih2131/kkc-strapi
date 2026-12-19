@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_shared_faq_secs",
+  "info": {
+    "displayName": "faq_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "faq_list": {
+      "type": "component",
+      "component": "items.faq-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

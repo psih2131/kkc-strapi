@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_items_text_blocks",
+  "info": {
+    "displayName": "text_block"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

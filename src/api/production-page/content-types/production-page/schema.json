@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "production_pages",
+  "info": {
+    "singularName": "production-page",
+    "pluralName": "production-pages",
+    "displayName": "production_page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "production_hero_sec": {
+      "type": "component",
+      "component": "shared.production-hero-sec",
+      "repeatable": false
+    },
+    "production_trust_sec": {
+      "type": "component",
+      "component": "shared.production-trust-sec",
+      "repeatable": false
+    },
+    "structure_sec": {
+      "type": "component",
+      "component": "shared.structure-sec",
+      "repeatable": false
+    }
+  }
+}

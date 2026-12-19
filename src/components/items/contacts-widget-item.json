@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_items_contacts_widget_items",
+  "info": {
+    "displayName": "contacts-widget-item"
+  },
+  "options": {},
+  "attributes": {
+    "svg_icon_code": {
+      "type": "text"
+    },
+    "title_item": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

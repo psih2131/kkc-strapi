@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_shared_about_stats_secs",
+  "info": {
+    "displayName": "about_stats_sec"
+  },
+  "options": {},
+  "attributes": {
+    "stats": {
+      "type": "component",
+      "component": "items.about-stat-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

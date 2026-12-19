@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_items_time_work_items",
+  "info": {
+    "displayName": "time_work_item"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

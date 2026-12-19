@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_shared_contacts_sec_component_lists",
+  "info": {
+    "displayName": "contacts_sec_component_list"
+  },
+  "options": {},
+  "attributes": {
+    "phones": {
+      "type": "component",
+      "component": "items.contact-item-sec",
+      "repeatable": true
+    },
+    "emails": {
+      "type": "component",
+      "component": "items.contact-item-sec",
+      "repeatable": true
+    },
+    "address": {
+      "type": "string"
+    },
+    "time_work": {
+      "type": "component",
+      "component": "items.time-work-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

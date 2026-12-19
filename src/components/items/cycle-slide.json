@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_items_cycle_slides",
+  "info": {
+    "displayName": "cycle_slide"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "svg_icon": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

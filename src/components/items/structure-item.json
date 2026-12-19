@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_items_structure_items",
+  "info": {
+    "displayName": "structure_item"
+  },
+  "options": {},
+  "attributes": {
+    "anchor": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "photos": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "facts": {
+      "type": "component",
+      "component": "items.stat-item",
+      "repeatable": true
+    },
+    "text": {
+      "type": "richtext"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

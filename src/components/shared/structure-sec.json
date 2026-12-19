@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_structure_secs",
+  "info": {
+    "displayName": "structure_sec"
+  },
+  "options": {},
+  "attributes": {
+    "show_logo": {
+      "type": "boolean",
+      "default": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "items": {
+      "type": "component",
+      "component": "items.structure-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

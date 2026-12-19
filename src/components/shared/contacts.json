@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_shared_contacts",
+  "info": {
+    "displayName": "contacts"
+  },
+  "options": {},
+  "attributes": {
+    "main_phones": {
+      "type": "component",
+      "component": "items.contact-item-sec",
+      "repeatable": true
+    },
+    "sale_phones": {
+      "type": "component",
+      "component": "items.contact-item-sec",
+      "repeatable": true
+    },
+    "emails": {
+      "type": "component",
+      "component": "items.contact-item-sec",
+      "repeatable": true
+    },
+    "time_work": {
+      "type": "component",
+      "component": "items.time-work-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

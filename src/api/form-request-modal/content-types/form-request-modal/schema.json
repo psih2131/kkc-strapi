@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "form_request_modals",
+  "info": {
+    "singularName": "form-request-modal",
+    "pluralName": "form-request-modals",
+    "displayName": "form_request_modal"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "page_url": {
+      "type": "string"
+    }
+  }
+}

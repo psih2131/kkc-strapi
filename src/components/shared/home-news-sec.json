@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_home_news_secs",
+  "info": {
+    "displayName": "home_news_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "news_slider": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::new.new"
+    }
+  },
+  "config": {}
+}

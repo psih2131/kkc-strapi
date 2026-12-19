@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_about_story_secs",
+  "info": {
+    "displayName": "about_story_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "text": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

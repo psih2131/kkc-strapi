@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_shared_hero_about_secs",
+  "info": {
+    "displayName": "hero_about_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "stat_item_1": {
+      "type": "component",
+      "component": "items.stat-item",
+      "repeatable": false
+    },
+    "stat_item_2": {
+      "type": "component",
+      "component": "items.stat-item",
+      "repeatable": false
+    },
+    "img_1": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "img_2": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "list": {
+      "type": "component",
+      "component": "items.list-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

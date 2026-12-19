@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_items_footer_contact_items",
+  "info": {
+    "displayName": "footer_contact_item"
+  },
+  "options": {},
+  "attributes": {
+    "svg_icom": {
+      "type": "text"
+    },
+    "value": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

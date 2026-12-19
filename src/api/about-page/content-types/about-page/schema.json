@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_pages",
+  "info": {
+    "singularName": "about-page",
+    "pluralName": "about-pages",
+    "displayName": "about_page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "about_hero_sec": {
+      "type": "component",
+      "component": "shared.about-hero-sec",
+      "repeatable": false
+    },
+    "about_stats_sec": {
+      "type": "component",
+      "component": "shared.about-stats-sec",
+      "repeatable": false
+    },
+    "about_story_sec": {
+      "type": "component",
+      "component": "shared.about-story-sec",
+      "repeatable": false
+    },
+    "structure_sec": {
+      "type": "component",
+      "component": "shared.structure-sec",
+      "repeatable": false
+    }
+  }
+}

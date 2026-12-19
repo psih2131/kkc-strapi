@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_items_contact_item_secs",
+  "info": {
+    "displayName": "contact_item_sec"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

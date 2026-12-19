@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_home_cycle_secs",
+  "info": {
+    "displayName": "home_cycle_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "cycle_slider": {
+      "type": "component",
+      "component": "items.cycle-slide",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

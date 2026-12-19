@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_items_list_items",
+  "info": {
+    "displayName": "list_item"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
