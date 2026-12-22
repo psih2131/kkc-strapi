@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_products_trust_secs",
+  "info": {
+    "displayName": "trust_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "box_1_title": {
+      "type": "string"
+    },
+    "box_1_text": {
+      "type": "string"
+    },
+    "box_2_title": {
+      "type": "string"
+    },
+    "box_2_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

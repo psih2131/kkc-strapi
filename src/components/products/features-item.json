@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_products_features_items",
+  "info": {
+    "displayName": "features_item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

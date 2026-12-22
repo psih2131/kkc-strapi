@@ -65,6 +65,14 @@
             {
               "uid": "api::certificate-sec-component.certificate-sec-component",
               "type": "contentType"
+            },
+            {
+              "uid": "api::parts-sec-component.parts-sec-component",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::product-plant-sec-component.product-plant-sec-component",
+              "type": "contentType"
             }
           ]
         },
@@ -88,6 +96,10 @@
             {
               "uid": "api::production-page.production-page",
               "type": "contentType"
+            },
+            {
+              "uid": "api::gallery-page.gallery-page",
+              "type": "contentType"
             }
           ]
         },
@@ -96,6 +108,33 @@
           "name": "single-pages",
           "id": "grp_e19dcc6800d4465583ee4f15",
           "children": []
+        },
+        {
+          "parent": null,
+          "name": "products",
+          "id": "grp_9a8d14eac1bf4d36b45ef00c",
+          "children": [
+            {
+              "uid": "api::konveernye-roliki.konveernye-roliki",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::konveernye-barabany.konveernye-barabany",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::rolikoopory.rolikoopory",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::vintovye-konveery.vintovye-konveery",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::kovshi.kovshi",
+              "type": "contentType"
+            }
+          ]
         }
       ]
     }

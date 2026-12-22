@@ -18,6 +18,11 @@
       "type": "component",
       "component": "items.slider-photo-item",
       "repeatable": true
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo-page",
+      "repeatable": false
     }
   }
 }

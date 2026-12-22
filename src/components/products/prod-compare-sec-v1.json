@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_products_prod_compare_sec_v1s",
+  "info": {
+    "displayName": "prod_compare_sec_v1"
+  },
+  "options": {},
+  "attributes": {
+    "title_sec": {
+      "type": "string"
+    },
+    "compare_item": {
+      "type": "component",
+      "component": "products.compare-item",
+      "repeatable": false
+    },
+    "compare_item_negative": {
+      "type": "component",
+      "component": "products.compare-item",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

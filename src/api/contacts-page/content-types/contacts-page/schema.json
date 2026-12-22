@@ -34,6 +34,11 @@
     },
     "map_coordinates_yandex": {
       "type": "string"
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo-page",
+      "repeatable": false
     }
   }
 }

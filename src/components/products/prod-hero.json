@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_products_prod_heroes",
+  "info": {
+    "displayName": "prod_hero"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "text": {
+      "type": "text"
+    },
+    "btn_text_1": {
+      "type": "string"
+    },
+    "btn_text_2": {
+      "type": "string"
+    },
+    "btn_2_file": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "slider_title": {
+      "type": "string"
+    },
+    "slider_image": {
+      "type": "component",
+      "component": "products.prod-slider-hero",
+      "repeatable": false
+    },
+    "nav_tabs": {
+      "type": "component",
+      "component": "products.prod-hero-nav",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

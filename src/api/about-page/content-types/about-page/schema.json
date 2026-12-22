@@ -30,6 +30,11 @@
       "type": "component",
       "component": "shared.structure-sec",
       "repeatable": false
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo-page",
+      "repeatable": false
     }
   }
 }

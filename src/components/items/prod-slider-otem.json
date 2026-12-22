@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_items_prod_slider_otems",
+  "info": {
+    "displayName": "prod_slider_otem"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

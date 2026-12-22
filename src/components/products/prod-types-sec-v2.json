@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_products_prod_types_sec_v2s",
+  "info": {
+    "displayName": "prod_types_sec_v2"
+  },
+  "options": {},
+  "attributes": {
+    "title_sec": {
+      "type": "string"
+    },
+    "text_sec": {
+      "type": "text"
+    },
+    "slider_types_v2": {
+      "type": "component",
+      "component": "products.slider-types-v2",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

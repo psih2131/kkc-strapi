@@ -510,6 +510,7 @@ export interface ApiAboutPageAboutPage extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
     structure_sec: Schema.Attribute.Component<'shared.structure-sec', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -577,6 +578,7 @@ export interface ApiContactsPageContactsPage extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     map_coordinates_yandex: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
     text: Schema.Attribute.Text;
     title: Schema.Attribute.Text;
     updatedAt: Schema.Attribute.DateTime;
@@ -806,6 +808,7 @@ export interface ApiGalleryPageGalleryPage extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
     slider_photo: Schema.Attribute.Component<'items.slider-photo-item', true>;
     top_slider_title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
@@ -844,6 +847,7 @@ export interface ApiGalleryGallery extends Struct.CollectionTypeSchema {
       'api::gallery.gallery'
     >;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
     slug: Schema.Attribute.UID<'title'>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
@@ -909,7 +913,129 @@ export interface ApiHomePageHomePage extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     mission_sec: Schema.Attribute.Component<'shared.mission-sec', false>;
+    products_sec: Schema.Attribute.Component<'shared.products-sec', false>;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiKonveernyeBarabanyKonveernyeBarabany
+  extends Struct.SingleTypeSchema {
+  collectionName: 'konveernye_barabanies';
+  info: {
+    displayName: 'konveernye-barabany';
+    pluralName: 'konveernye-barabanies';
+    singularName: 'konveernye-barabany';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    hero_section: Schema.Attribute.Component<'products.prod-hero', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::konveernye-barabany.konveernye-barabany'
+    > &
+      Schema.Attribute.Private;
+    prod_features_sec: Schema.Attribute.Component<
+      'products.prod-features-sec',
+      false
+    >;
+    prod_specs_sec_v1: Schema.Attribute.Component<
+      'products.prod-specs-sec-v1',
+      false
+    >;
+    prod_types_sec: Schema.Attribute.Component<
+      'products.prod-types-sec',
+      false
+    >;
+    publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
+    trust_sec: Schema.Attribute.Component<'products.trust-sec', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiKonveernyeRolikiKonveernyeRoliki
+  extends Struct.SingleTypeSchema {
+  collectionName: 'konveernye_rolikis';
+  info: {
+    displayName: 'konveernye-roliki';
+    pluralName: 'konveernye-rolikis';
+    singularName: 'konveernye-roliki';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    hero_sec: Schema.Attribute.Component<'products.prod-hero', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::konveernye-roliki.konveernye-roliki'
+    > &
+      Schema.Attribute.Private;
+    prod_compare_sec_v1: Schema.Attribute.Component<
+      'products.prod-compare-sec-v1',
+      false
+    >;
+    prod_specs_sec_v1: Schema.Attribute.Component<
+      'products.prod-specs-sec-v1',
+      false
+    >;
+    prod_types_sec: Schema.Attribute.Component<
+      'products.prod-types-sec',
+      false
+    >;
+    publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
+    trust_sec: Schema.Attribute.Component<'products.trust-sec', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiKovshiKovshi extends Struct.SingleTypeSchema {
+  collectionName: 'kovshis';
+  info: {
+    displayName: 'kovshi';
+    pluralName: 'kovshis';
+    singularName: 'kovshi';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    hero_section: Schema.Attribute.Component<'products.prod-hero', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::kovshi.kovshi'
+    > &
+      Schema.Attribute.Private;
+    prod_specs_sec_v1: Schema.Attribute.Component<
+      'products.prod-specs-sec-v1',
+      false
+    >;
+    publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
+    types_sec: Schema.Attribute.Component<'products.prod-types-sec', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -941,6 +1067,7 @@ export interface ApiNewNew extends Struct.CollectionTypeSchema {
     preview_image: Schema.Attribute.Media<'images'>;
     publishedAt: Schema.Attribute.DateTime;
     recommended_news: Schema.Attribute.Relation<'manyToMany', 'api::new.new'>;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
     slug: Schema.Attribute.UID<'title'>;
     small_descriotion: Schema.Attribute.Text;
     text: Schema.Attribute.RichText;
@@ -974,6 +1101,7 @@ export interface ApiNewsCategoryNewsCategory
       Schema.Attribute.Private;
     news: Schema.Attribute.Relation<'manyToMany', 'api::new.new'>;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
     slug: Schema.Attribute.UID<'title'>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
@@ -1012,6 +1140,71 @@ export interface ApiPartnersSecComponentPartnersSecComponent
   };
 }
 
+export interface ApiPartsSecComponentPartsSecComponent
+  extends Struct.SingleTypeSchema {
+  collectionName: 'parts_sec_components';
+  info: {
+    displayName: 'parts_sec_component';
+    pluralName: 'parts-sec-components';
+    singularName: 'parts-sec-component';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::parts-sec-component.parts-sec-component'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    section_title: Schema.Attribute.String;
+    text_1: Schema.Attribute.String;
+    text_2: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiProductPlantSecComponentProductPlantSecComponent
+  extends Struct.SingleTypeSchema {
+  collectionName: 'product_plant_sec_components';
+  info: {
+    displayName: 'product_plant_sec_component';
+    pluralName: 'product-plant-sec-components';
+    singularName: 'product-plant-sec-component';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::product-plant-sec-component.product-plant-sec-component'
+    > &
+      Schema.Attribute.Private;
+    product_plant_item: Schema.Attribute.Component<
+      'items.product-plant-item',
+      true
+    >;
+    publishedAt: Schema.Attribute.DateTime;
+    text: Schema.Attribute.Text;
+    title_sec: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiProductionPageProductionPage
   extends Struct.SingleTypeSchema {
   collectionName: 'production_pages';
@@ -1042,7 +1235,86 @@ export interface ApiProductionPageProductionPage
       false
     >;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
     structure_sec: Schema.Attribute.Component<'shared.structure-sec', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiRolikooporyRolikoopory extends Struct.SingleTypeSchema {
+  collectionName: 'rolikoopories';
+  info: {
+    displayName: 'rolikoopory';
+    pluralName: 'rolikoopories';
+    singularName: 'rolikoopory';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    hero_section: Schema.Attribute.Component<'products.prod-hero', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::rolikoopory.rolikoopory'
+    > &
+      Schema.Attribute.Private;
+    prod_specs_sec_v1: Schema.Attribute.Component<
+      'products.prod-specs-sec-v1',
+      false
+    >;
+    prod_types_sec_v2: Schema.Attribute.Component<
+      'products.prod-types-sec-v2',
+      false
+    >;
+    publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
+    trust_sec: Schema.Attribute.Component<'products.trust-sec', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiVintovyeKonveeryVintovyeKonveery
+  extends Struct.SingleTypeSchema {
+  collectionName: 'vintovye_konveeries';
+  info: {
+    displayName: 'vintovye-konveery';
+    pluralName: 'vintovye-konveeries';
+    singularName: 'vintovye-konveery';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    hero_section: Schema.Attribute.Component<'products.prod-hero', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::vintovye-konveery.vintovye-konveery'
+    > &
+      Schema.Attribute.Private;
+    prod_compare_v2: Schema.Attribute.Component<
+      'products.prod-compare-v2',
+      false
+    >;
+    prod_specs_sec_v1: Schema.Attribute.Component<
+      'products.prod-specs-sec-v1',
+      false
+    >;
+    publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo-page', false>;
+    trust_sec: Schema.Attribute.Component<'products.trust-sec', false>;
+    types_sec: Schema.Attribute.Component<'products.prod-types-sec', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1597,10 +1869,17 @@ declare module '@strapi/strapi' {
       'api::gallery.gallery': ApiGalleryGallery;
       'api::header-component.header-component': ApiHeaderComponentHeaderComponent;
       'api::home-page.home-page': ApiHomePageHomePage;
+      'api::konveernye-barabany.konveernye-barabany': ApiKonveernyeBarabanyKonveernyeBarabany;
+      'api::konveernye-roliki.konveernye-roliki': ApiKonveernyeRolikiKonveernyeRoliki;
+      'api::kovshi.kovshi': ApiKovshiKovshi;
       'api::new.new': ApiNewNew;
       'api::news-category.news-category': ApiNewsCategoryNewsCategory;
       'api::partners-sec-component.partners-sec-component': ApiPartnersSecComponentPartnersSecComponent;
+      'api::parts-sec-component.parts-sec-component': ApiPartsSecComponentPartsSecComponent;
+      'api::product-plant-sec-component.product-plant-sec-component': ApiProductPlantSecComponentProductPlantSecComponent;
       'api::production-page.production-page': ApiProductionPageProductionPage;
+      'api::rolikoopory.rolikoopory': ApiRolikooporyRolikoopory;
+      'api::vintovye-konveery.vintovye-konveery': ApiVintovyeKonveeryVintovyeKonveery;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
       'plugin::i18n.locale': PluginI18NLocale;

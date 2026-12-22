@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_shared_seo_hreflangs",
+  "info": {
+    "displayName": "seo_hreflang"
+  },
+  "options": {},
+  "attributes": {
+    "hreflang": {
+      "type": "string",
+      "required": true,
+      "regex": "^(?:[a-zA-Z]{2,3}(?:-[a-zA-Z0-9]{2,8})*|x-default)$"
+    },
+    "url": {
+      "type": "text",
+      "required": true,
+      "regex": "^https?://[^\\s/]+(?:/\\S*)?$"
+    }
+  },
+  "config": {
+    "metadatas": {
+      "hreflang": {
+        "edit": {
+          "label": "Язык и регион (hreflang)",
+          "description": "Например: ru, en-GB, zh-Hant или x-default."
+        },
+        "list": {}
+      },
+      "url": {
+        "edit": {
+          "label": "Полный URL языковой версии",
+          "placeholder": "https://example.com/en/"
+        },
+        "list": {}
+      }
+    }
+  }
+}

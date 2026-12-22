@@ -104,6 +104,30 @@ export interface ItemsListItem extends Struct.ComponentSchema {
   };
 }
 
+export interface ItemsProdSliderOtem extends Struct.ComponentSchema {
+  collectionName: 'components_items_prod_slider_otems';
+  info: {
+    displayName: 'prod_slider_otem';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    link: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface ItemsProductPlantItem extends Struct.ComponentSchema {
+  collectionName: 'components_items_product_plant_items';
+  info: {
+    displayName: 'product-plant-item';
+  };
+  attributes: {
+    img: Schema.Attribute.Media<'images'>;
+    link: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface ItemsSliderPhotoItem extends Struct.ComponentSchema {
   collectionName: 'components_items_slider_photo_items';
   info: {
@@ -160,6 +184,281 @@ export interface ItemsTimeWorkItem extends Struct.ComponentSchema {
   attributes: {
     name: Schema.Attribute.String;
     value: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsCompareItem extends Struct.ComponentSchema {
+  collectionName: 'components_products_compare_items';
+  info: {
+    displayName: 'compare_item';
+  };
+  attributes: {
+    compare_item_list: Schema.Attribute.Component<
+      'products.prod-spec-list',
+      true
+    >;
+    image: Schema.Attribute.Media<'images'>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsFeaturesItem extends Struct.ComponentSchema {
+  collectionName: 'components_products_features_items';
+  info: {
+    displayName: 'features_item';
+  };
+  attributes: {
+    text: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdCompareItemV2 extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_compare_item_v2s';
+  info: {
+    displayName: 'prod_compare_item_v2';
+  };
+  attributes: {
+    compare_list: Schema.Attribute.Component<'items.list-item', true>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdCompareSecV1 extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_compare_sec_v1s';
+  info: {
+    displayName: 'prod_compare_sec_v1';
+  };
+  attributes: {
+    compare_item: Schema.Attribute.Component<'products.compare-item', false>;
+    compare_item_negative: Schema.Attribute.Component<
+      'products.compare-item',
+      false
+    >;
+    title_sec: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdCompareV2 extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_compare_v2s';
+  info: {
+    displayName: 'prod_compare_v2';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    prod_compare_item_1: Schema.Attribute.Component<
+      'products.prod-compare-item-v2',
+      false
+    >;
+    prod_compare_item_2: Schema.Attribute.Component<
+      'products.prod-compare-item-v2',
+      false
+    >;
+    title_section: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdFeaturesSec extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_features_secs';
+  info: {
+    displayName: 'prod_features_sec';
+  };
+  attributes: {
+    features_item_1: Schema.Attribute.Component<
+      'products.features-item',
+      false
+    >;
+    features_item_2: Schema.Attribute.Component<
+      'products.features-item',
+      false
+    >;
+    features_item_3: Schema.Attribute.Component<
+      'products.features-item',
+      false
+    >;
+    features_item_4: Schema.Attribute.Component<
+      'products.features-item',
+      false
+    >;
+    features_item_5: Schema.Attribute.Component<
+      'products.features-item',
+      false
+    >;
+    sec_text: Schema.Attribute.Text;
+    sec_title: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdHero extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_heroes';
+  info: {
+    displayName: 'prod_hero';
+  };
+  attributes: {
+    btn_2_file: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    btn_text_1: Schema.Attribute.String;
+    btn_text_2: Schema.Attribute.String;
+    nav_tabs: Schema.Attribute.Component<'products.prod-hero-nav', false>;
+    slider_image: Schema.Attribute.Component<
+      'products.prod-slider-hero',
+      false
+    >;
+    slider_title: Schema.Attribute.String;
+    text: Schema.Attribute.Text;
+    title: Schema.Attribute.Text;
+  };
+}
+
+export interface ProductsProdHeroNav extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_hero_navs';
+  info: {
+    displayName: 'prod_hero_nav';
+  };
+  attributes: {
+    tab_1_link: Schema.Attribute.String;
+    tab_1_title: Schema.Attribute.String;
+    tab_2_link: Schema.Attribute.String;
+    tab_2_title: Schema.Attribute.String;
+    tab_3_link: Schema.Attribute.String;
+    tab_3_title: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdSliderHero extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_slider_heroes';
+  info: {
+    displayName: 'prod_slider_hero';
+  };
+  attributes: {
+    images: Schema.Attribute.Media<'images', true>;
+  };
+}
+
+export interface ProductsProdSpecBox extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_spec_boxes';
+  info: {
+    displayName: 'prod_spec_box';
+  };
+  attributes: {
+    text: Schema.Attribute.String;
+    value: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdSpecList extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_spec_lists';
+  info: {
+    displayName: 'prod_spec_list';
+  };
+  attributes: {
+    text: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdSpecsSecV1 extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_specs_sec_v1s';
+  info: {
+    displayName: 'prod_specs_sec_v1';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    price_list_text: Schema.Attribute.String;
+    prod_spec_box_1: Schema.Attribute.Component<
+      'products.prod-spec-box',
+      false
+    >;
+    prod_spec_box_2: Schema.Attribute.Component<
+      'products.prod-spec-box',
+      false
+    >;
+    prod_spec_list: Schema.Attribute.Component<'products.prod-spec-list', true>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdTypesSec extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_types_secs';
+  info: {
+    displayName: 'prod_types_sec';
+  };
+  attributes: {
+    prod_types_slider: Schema.Attribute.Component<
+      'products.prod-types-slider',
+      true
+    >;
+    text: Schema.Attribute.Text;
+    title_sec: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdTypesSecV2 extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_types_sec_v2s';
+  info: {
+    displayName: 'prod_types_sec_v2';
+  };
+  attributes: {
+    slider_types_v2: Schema.Attribute.Component<
+      'products.slider-types-v2',
+      true
+    >;
+    text_sec: Schema.Attribute.Text;
+    title_sec: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsProdTypesSlider extends Struct.ComponentSchema {
+  collectionName: 'components_products_prod_types_sliders';
+  info: {
+    displayName: 'prod_types_slider';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    title: Schema.Attribute.String;
+    values: Schema.Attribute.Text;
+  };
+}
+
+export interface ProductsSliderTypesV2 extends Struct.ComponentSchema {
+  collectionName: 'components_products_slider_types_v2s';
+  info: {
+    displayName: 'slider_types_v2';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    img: Schema.Attribute.Media<'images'>;
+    slider_types_v2_value_item: Schema.Attribute.Component<
+      'products.slider-types-v2-value-item',
+      true
+    >;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsSliderTypesV2ValueItem extends Struct.ComponentSchema {
+  collectionName: 'components_products_slider_types_v2_value_items';
+  info: {
+    displayName: 'slider_types_v2_value_item';
+  };
+  attributes: {
+    title: Schema.Attribute.String;
+    value: Schema.Attribute.String;
+  };
+}
+
+export interface ProductsTrustSec extends Struct.ComponentSchema {
+  collectionName: 'components_products_trust_secs';
+  info: {
+    displayName: 'trust_sec';
+  };
+  attributes: {
+    box_1_text: Schema.Attribute.String;
+    box_1_title: Schema.Attribute.String;
+    box_2_text: Schema.Attribute.String;
+    box_2_title: Schema.Attribute.String;
+    text: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
   };
 }
 
@@ -326,6 +625,71 @@ export interface SharedProductionTrustSec extends Struct.ComponentSchema {
   };
 }
 
+export interface SharedProductsSec extends Struct.ComponentSchema {
+  collectionName: 'components_shared_products_secs';
+  info: {
+    displayName: 'products_sec';
+  };
+  attributes: {
+    prod_slider_items: Schema.Attribute.Component<
+      'items.prod-slider-otem',
+      true
+    >;
+    title_section: Schema.Attribute.String;
+  };
+}
+
+export interface SharedSeoHreflang extends Struct.ComponentSchema {
+  collectionName: 'components_shared_seo_hreflangs';
+  info: {
+    displayName: 'seo_hreflang';
+  };
+  attributes: {
+    hreflang: Schema.Attribute.String & Schema.Attribute.Required;
+    url: Schema.Attribute.Text & Schema.Attribute.Required;
+  };
+}
+
+export interface SharedSeoPage extends Struct.ComponentSchema {
+  collectionName: 'components_shared_seo_pages';
+  info: {
+    displayName: 'seo_page';
+    icon: 'alien';
+  };
+  attributes: {
+    article_expiration_time: Schema.Attribute.DateTime;
+    article_modified_time: Schema.Attribute.DateTime;
+    article_published_time: Schema.Attribute.DateTime;
+    article_section: Schema.Attribute.String;
+    article_tags: Schema.Attribute.Text;
+    author: Schema.Attribute.String;
+    canonical_url: Schema.Attribute.Text;
+    og_description: Schema.Attribute.Text;
+    og_image: Schema.Attribute.Media<'images'>;
+    og_image_alt: Schema.Attribute.String;
+    og_locale: Schema.Attribute.String;
+    og_site_name: Schema.Attribute.String;
+    og_title: Schema.Attribute.String;
+    og_type: Schema.Attribute.Enumeration<
+      ['website', 'article', 'product', 'profile']
+    >;
+    og_url: Schema.Attribute.Text;
+    seo_description: Schema.Attribute.String;
+    seo_keywords: Schema.Attribute.String;
+    seo_title: Schema.Attribute.String;
+    structured_data: Schema.Attribute.JSON;
+    twitter_card: Schema.Attribute.Enumeration<
+      ['summary', 'summary_large_image']
+    >;
+    twitter_creator: Schema.Attribute.String;
+    twitter_description: Schema.Attribute.Text;
+    twitter_image: Schema.Attribute.Media<'images'>;
+    twitter_image_alt: Schema.Attribute.String;
+    twitter_site: Schema.Attribute.String;
+    twitter_title: Schema.Attribute.String;
+  };
+}
+
 export interface SharedStructureSec extends Struct.ComponentSchema {
   collectionName: 'components_shared_structure_secs';
   info: {
@@ -350,11 +714,31 @@ declare module '@strapi/strapi' {
       'items.faq-item': ItemsFaqItem;
       'items.footer-contact-item': ItemsFooterContactItem;
       'items.list-item': ItemsListItem;
+      'items.prod-slider-otem': ItemsProdSliderOtem;
+      'items.product-plant-item': ItemsProductPlantItem;
       'items.slider-photo-item': ItemsSliderPhotoItem;
       'items.stat-item': ItemsStatItem;
       'items.structure-item': ItemsStructureItem;
       'items.text-block': ItemsTextBlock;
       'items.time-work-item': ItemsTimeWorkItem;
+      'products.compare-item': ProductsCompareItem;
+      'products.features-item': ProductsFeaturesItem;
+      'products.prod-compare-item-v2': ProductsProdCompareItemV2;
+      'products.prod-compare-sec-v1': ProductsProdCompareSecV1;
+      'products.prod-compare-v2': ProductsProdCompareV2;
+      'products.prod-features-sec': ProductsProdFeaturesSec;
+      'products.prod-hero': ProductsProdHero;
+      'products.prod-hero-nav': ProductsProdHeroNav;
+      'products.prod-slider-hero': ProductsProdSliderHero;
+      'products.prod-spec-box': ProductsProdSpecBox;
+      'products.prod-spec-list': ProductsProdSpecList;
+      'products.prod-specs-sec-v1': ProductsProdSpecsSecV1;
+      'products.prod-types-sec': ProductsProdTypesSec;
+      'products.prod-types-sec-v2': ProductsProdTypesSecV2;
+      'products.prod-types-slider': ProductsProdTypesSlider;
+      'products.slider-types-v2': ProductsSliderTypesV2;
+      'products.slider-types-v2-value-item': ProductsSliderTypesV2ValueItem;
+      'products.trust-sec': ProductsTrustSec;
       'shared.about-hero-sec': SharedAboutHeroSec;
       'shared.about-stats-sec': SharedAboutStatsSec;
       'shared.about-story-sec': SharedAboutStorySec;
@@ -368,6 +752,9 @@ declare module '@strapi/strapi' {
       'shared.mission-sec': SharedMissionSec;
       'shared.production-hero-sec': SharedProductionHeroSec;
       'shared.production-trust-sec': SharedProductionTrustSec;
+      'shared.products-sec': SharedProductsSec;
+      'shared.seo-hreflang': SharedSeoHreflang;
+      'shared.seo-page': SharedSeoPage;
       'shared.structure-sec': SharedStructureSec;
     }
   }

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_products_prod_types_sliders",
+  "info": {
+    "displayName": "prod_types_slider"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "values": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

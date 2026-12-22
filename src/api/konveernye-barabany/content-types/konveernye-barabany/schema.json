@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "konveernye_barabanies",
+  "info": {
+    "singularName": "konveernye-barabany",
+    "pluralName": "konveernye-barabanies",
+    "displayName": "konveernye-barabany"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero_section": {
+      "type": "component",
+      "component": "products.prod-hero",
+      "repeatable": false
+    },
+    "trust_sec": {
+      "type": "component",
+      "component": "products.trust-sec",
+      "repeatable": false
+    },
+    "prod_specs_sec_v1": {
+      "type": "component",
+      "component": "products.prod-specs-sec-v1",
+      "repeatable": false
+    },
+    "prod_features_sec": {
+      "type": "component",
+      "component": "products.prod-features-sec",
+      "repeatable": false
+    },
+    "prod_types_sec": {
+      "type": "component",
+      "component": "products.prod-types-sec",
+      "repeatable": false
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo-page",
+      "repeatable": false
+    }
+  }
+}

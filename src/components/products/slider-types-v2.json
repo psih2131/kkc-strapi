@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_products_slider_types_v2s",
+  "info": {
+    "displayName": "slider_types_v2"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description": {
+      "type": "text"
+    },
+    "slider_types_v2_value_item": {
+      "type": "component",
+      "component": "products.slider-types-v2-value-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

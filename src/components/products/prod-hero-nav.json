@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_products_prod_hero_navs",
+  "info": {
+    "displayName": "prod_hero_nav"
+  },
+  "options": {},
+  "attributes": {
+    "tab_1_title": {
+      "type": "string"
+    },
+    "tab_1_link": {
+      "type": "string"
+    },
+    "tab_2_title": {
+      "type": "string"
+    },
+    "tab_2_link": {
+      "type": "string"
+    },
+    "tab_3_title": {
+      "type": "string"
+    },
+    "tab_3_link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

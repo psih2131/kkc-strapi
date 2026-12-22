@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_products_prod_spec_lists",
+  "info": {
+    "displayName": "prod_spec_list"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

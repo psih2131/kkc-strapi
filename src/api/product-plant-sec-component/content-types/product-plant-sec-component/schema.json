@@ -1,0 +1,26 @@
+{
+  "kind": "singleType",
+  "collectionName": "product_plant_sec_components",
+  "info": {
+    "singularName": "product-plant-sec-component",
+    "pluralName": "product-plant-sec-components",
+    "displayName": "product_plant_sec_component"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title_sec": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "product_plant_item": {
+      "type": "component",
+      "component": "items.product-plant-item",
+      "repeatable": true
+    }
+  }
+}

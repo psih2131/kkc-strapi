@@ -1,0 +1,362 @@
+{
+  "collectionName": "components_shared_seo_pages",
+  "info": {
+    "displayName": "seo_page",
+    "icon": "alien"
+  },
+  "options": {},
+  "attributes": {
+    "seo_title": {
+      "type": "string"
+    },
+    "seo_description": {
+      "type": "string"
+    },
+    "seo_keywords": {
+      "type": "string"
+    },
+    "canonical_url": {
+      "type": "text",
+      "regex": "^https?://[^\\s/]+(?:/\\S*)?$"
+    },
+    "og_title": {
+      "type": "string"
+    },
+    "og_description": {
+      "type": "text"
+    },
+    "og_type": {
+      "type": "enumeration",
+      "enum": [
+        "website",
+        "article",
+        "product",
+        "profile"
+      ]
+    },
+    "og_url": {
+      "type": "text",
+      "regex": "^https?://[^\\s/]+(?:/\\S*)?$"
+    },
+    "og_site_name": {
+      "type": "string"
+    },
+    "og_locale": {
+      "type": "string"
+    },
+    "og_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "og_image_alt": {
+      "type": "string"
+    },
+    "twitter_card": {
+      "type": "enumeration",
+      "enum": [
+        "summary",
+        "summary_large_image"
+      ]
+    },
+    "twitter_title": {
+      "type": "string"
+    },
+    "twitter_description": {
+      "type": "text"
+    },
+    "twitter_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "twitter_image_alt": {
+      "type": "string"
+    },
+    "twitter_site": {
+      "type": "string"
+    },
+    "twitter_creator": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string"
+    },
+    "article_section": {
+      "type": "string"
+    },
+    "article_tags": {
+      "type": "text"
+    },
+    "article_published_time": {
+      "type": "datetime"
+    },
+    "article_modified_time": {
+      "type": "datetime"
+    },
+    "article_expiration_time": {
+      "type": "datetime"
+    },
+    "structured_data": {
+      "type": "json"
+    }
+  },
+  "config": {
+    "metadatas": {
+      "seo_title": {
+        "edit": {
+          "label": "Заголовок страницы (Title)",
+          "description": "Уникальный заголовок для вкладки браузера и поиска."
+        },
+        "list": {}
+      },
+      "seo_description": {
+        "edit": {
+          "label": "Описание страницы (Description)",
+          "description": "Краткое описание для поисковой выдачи."
+        },
+        "list": {}
+      },
+      "seo_keywords": {
+        "edit": {
+          "label": "Ключевые слова (Keywords)",
+          "description": "Через запятую. Google не использует этот тег для ранжирования."
+        },
+        "list": {}
+      },
+      "seo_h1": {
+        "edit": {
+          "label": "Заголовок H1",
+          "description": "Заполните, если нужен отдельный видимый заголовок страницы."
+        },
+        "list": {}
+      },
+      "breadcrumb_title": {
+        "edit": {
+          "label": "Название в хлебных крошках"
+        },
+        "list": {}
+      },
+      "canonical_url": {
+        "edit": {
+          "label": "Канонический URL (canonical)",
+          "description": "Полный адрес основной версии страницы без UTM-меток.",
+          "placeholder": "https://example.com/products/"
+        },
+        "list": {}
+      },
+      "meta_robots": {
+        "edit": {
+          "label": "Индексация (robots)",
+          "description": "Директивы через запятую. noindex запрещает индексацию страницы.",
+          "placeholder": "index, follow, max-image-preview:large"
+        },
+        "list": {}
+      },
+      "googlebot": {
+        "edit": {
+          "label": "Дополнительные директивы Googlebot",
+          "placeholder": "max-snippet:-1, max-video-preview:-1"
+        },
+        "list": {}
+      },
+      "yandex_bot": {
+        "edit": {
+          "label": "Директивы Яндекса (yandex)",
+          "description": "Только если нужны отдельные правила для Яндекса."
+        },
+        "list": {}
+      },
+      "exclude_from_sitemap": {
+        "edit": {
+          "label": "Исключить из sitemap.xml",
+          "description": "Не заменяет запрет индексации через noindex."
+        },
+        "list": {}
+      },
+      "sitemap_changefreq": {
+        "edit": {
+          "label": "Sitemap: частота обновлений"
+        },
+        "list": {}
+      },
+      "sitemap_priority": {
+        "edit": {
+          "label": "Sitemap: приоритет от 0 до 1",
+          "description": "Относительно других страниц сайта. Не влияет на позиции в Google."
+        },
+        "list": {}
+      },
+      "sitemap_lastmod": {
+        "edit": {
+          "label": "Sitemap: дата последнего значимого изменения"
+        },
+        "list": {}
+      },
+      "page_language": {
+        "edit": {
+          "label": "Язык страницы (HTML lang)",
+          "placeholder": "ru"
+        },
+        "list": {}
+      },
+      "hreflang": {
+        "edit": {
+          "label": "Языковые версии (hreflang)",
+          "description": "Укажите все варианты, включая текущую страницу. Для версии по умолчанию используйте x-default."
+        },
+        "list": {}
+      },
+      "og_title": {
+        "edit": {
+          "label": "Open Graph: заголовок ссылки"
+        },
+        "list": {}
+      },
+      "og_description": {
+        "edit": {
+          "label": "Open Graph: описание ссылки"
+        },
+        "list": {}
+      },
+      "og_type": {
+        "edit": {
+          "label": "Open Graph: тип страницы"
+        },
+        "list": {}
+      },
+      "og_url": {
+        "edit": {
+          "label": "Open Graph: URL страницы",
+          "description": "Обычно совпадает с каноническим адресом."
+        },
+        "list": {}
+      },
+      "og_site_name": {
+        "edit": {
+          "label": "Open Graph: название сайта"
+        },
+        "list": {}
+      },
+      "og_locale": {
+        "edit": {
+          "label": "Open Graph: язык и регион",
+          "placeholder": "ru_RU"
+        },
+        "list": {}
+      },
+      "og_image": {
+        "edit": {
+          "label": "Open Graph: изображение для соцсетей и мессенджеров",
+          "description": "Рекомендуемый размер — 1200 × 630 пикселей."
+        },
+        "list": {}
+      },
+      "og_image_alt": {
+        "edit": {
+          "label": "Open Graph: описание изображения (alt)"
+        },
+        "list": {}
+      },
+      "og_video_url": {
+        "edit": {
+          "label": "Open Graph: полный URL видео"
+        },
+        "list": {}
+      },
+      "twitter_card": {
+        "edit": {
+          "label": "X (Twitter): тип карточки",
+          "description": "summary — миниатюра, summary_large_image — крупное изображение."
+        },
+        "list": {}
+      },
+      "twitter_title": {
+        "edit": {
+          "label": "X (Twitter): заголовок"
+        },
+        "list": {}
+      },
+      "twitter_description": {
+        "edit": {
+          "label": "X (Twitter): описание"
+        },
+        "list": {}
+      },
+      "twitter_image": {
+        "edit": {
+          "label": "X (Twitter): изображение",
+          "description": "Для крупной карточки — пропорции 2:1, для миниатюры — 1:1."
+        },
+        "list": {}
+      },
+      "twitter_image_alt": {
+        "edit": {
+          "label": "X (Twitter): описание изображения (alt)"
+        },
+        "list": {}
+      },
+      "twitter_site": {
+        "edit": {
+          "label": "X (Twitter): аккаунт сайта",
+          "placeholder": "@company"
+        },
+        "list": {}
+      },
+      "twitter_creator": {
+        "edit": {
+          "label": "X (Twitter): аккаунт автора",
+          "placeholder": "@author"
+        },
+        "list": {}
+      },
+      "author": {
+        "edit": {
+          "label": "Автор материала"
+        },
+        "list": {}
+      },
+      "article_section": {
+        "edit": {
+          "label": "Статья: рубрика"
+        },
+        "list": {}
+      },
+      "article_tags": {
+        "edit": {
+          "label": "Статья: теги через запятую"
+        },
+        "list": {}
+      },
+      "article_published_time": {
+        "edit": {
+          "label": "Статья: дата публикации"
+        },
+        "list": {}
+      },
+      "article_modified_time": {
+        "edit": {
+          "label": "Статья: дата обновления"
+        },
+        "list": {}
+      },
+      "article_expiration_time": {
+        "edit": {
+          "label": "Статья: дата окончания актуальности"
+        },
+        "list": {}
+      },
+      "structured_data": {
+        "edit": {
+          "label": "Микроразметка Schema.org (JSON-LD)",
+          "description": "Объект или массив JSON без тегов <script>. Например, Product, Organization, Article, BreadcrumbList или FAQPage."
+        },
+        "list": {}
+      }
+    }
+  }
+}

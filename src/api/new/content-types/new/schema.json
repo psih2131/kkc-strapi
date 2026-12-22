@@ -48,6 +48,11 @@
       "relation": "manyToMany",
       "target": "api::news-category.news-category",
       "mappedBy": "news"
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo-page",
+      "repeatable": false
     }
   }
 }

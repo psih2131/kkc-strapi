@@ -23,6 +23,11 @@
       "relation": "manyToMany",
       "target": "api::new.new",
       "inversedBy": "news_categories"
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo-page",
+      "repeatable": false
     }
   }
 }

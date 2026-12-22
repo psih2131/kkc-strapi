@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_products_slider_types_v2_value_items",
+  "info": {
+    "displayName": "slider_types_v2_value_item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

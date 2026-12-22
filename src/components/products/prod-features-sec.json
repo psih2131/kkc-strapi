@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_products_prod_features_secs",
+  "info": {
+    "displayName": "prod_features_sec"
+  },
+  "options": {},
+  "attributes": {
+    "sec_title": {
+      "type": "string"
+    },
+    "sec_text": {
+      "type": "text"
+    },
+    "features_item_1": {
+      "type": "component",
+      "component": "products.features-item",
+      "repeatable": false
+    },
+    "features_item_2": {
+      "type": "component",
+      "component": "products.features-item",
+      "repeatable": false
+    },
+    "features_item_3": {
+      "type": "component",
+      "component": "products.features-item",
+      "repeatable": false
+    },
+    "features_item_4": {
+      "type": "component",
+      "component": "products.features-item",
+      "repeatable": false
+    },
+    "features_item_5": {
+      "type": "component",
+      "component": "products.features-item",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_products_secs",
+  "info": {
+    "displayName": "products_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title_section": {
+      "type": "string"
+    },
+    "prod_slider_items": {
+      "type": "component",
+      "component": "items.prod-slider-otem",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

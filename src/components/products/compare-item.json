@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_products_compare_items",
+  "info": {
+    "displayName": "compare_item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "compare_item_list": {
+      "type": "component",
+      "component": "products.prod-spec-list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_products_prod_slider_heroes",
+  "info": {
+    "displayName": "prod_slider_hero"
+  },
+  "options": {},
+  "attributes": {
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

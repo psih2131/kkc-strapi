@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_items_product_plant_items",
+  "info": {
+    "displayName": "product-plant-item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}
