@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cookie_consents",
+  "info": {
+    "singularName": "cookie-consent",
+    "pluralName": "cookie-consents",
+    "displayName": "cookie_consent"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "visitor_id": {
+      "type": "string"
+    },
+    "action": {
+      "type": "enumeration",
+      "enum": [
+        "accept",
+        "save"
+      ]
+    },
+    "analytics": {
+      "type": "boolean"
+    },
+    "source": {
+      "type": "enumeration",
+      "enum": [
+        "banner",
+        "settings"
+      ]
+    },
+    "page_url": {
+      "type": "string"
+    },
+    "consent_version": {
+      "type": "string"
+    },
+    "user_agent": {
+      "type": "text"
+    },
+    "ip": {
+      "type": "string"
+    }
+  }
+}

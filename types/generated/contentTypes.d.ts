@@ -684,6 +684,42 @@ export interface ApiCookieComponentCookieComponent
   };
 }
 
+export interface ApiCookieConsentCookieConsent
+  extends Struct.CollectionTypeSchema {
+  collectionName: 'cookie_consents';
+  info: {
+    displayName: 'cookie_consent';
+    pluralName: 'cookie-consents';
+    singularName: 'cookie-consent';
+  };
+  options: {
+    draftAndPublish: false;
+  };
+  attributes: {
+    action: Schema.Attribute.Enumeration<['accept', 'save']>;
+    analytics: Schema.Attribute.Boolean;
+    consent_version: Schema.Attribute.String;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    ip: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::cookie-consent.cookie-consent'
+    > &
+      Schema.Attribute.Private;
+    page_url: Schema.Attribute.String;
+    publishedAt: Schema.Attribute.DateTime;
+    source: Schema.Attribute.Enumeration<['banner', 'settings']>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    user_agent: Schema.Attribute.Text;
+    visitor_id: Schema.Attribute.String;
+  };
+}
+
 export interface ApiDocsPageDocsPage extends Struct.CollectionTypeSchema {
   collectionName: 'docs_pages';
   info: {
@@ -1862,6 +1898,7 @@ declare module '@strapi/strapi' {
       'api::contacts-sec-component.contacts-sec-component': ApiContactsSecComponentContactsSecComponent;
       'api::contacts-widget.contacts-widget': ApiContactsWidgetContactsWidget;
       'api::cookie-component.cookie-component': ApiCookieComponentCookieComponent;
+      'api::cookie-consent.cookie-consent': ApiCookieConsentCookieConsent;
       'api::docs-page.docs-page': ApiDocsPageDocsPage;
       'api::footer-component.footer-component': ApiFooterComponentFooterComponent;
       'api::form-request-modal.form-request-modal': ApiFormRequestModalFormRequestModal;
